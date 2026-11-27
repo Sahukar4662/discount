@@ -1,4 +1,4 @@
-# Discount Calculator
+# Discount Calculator with GST
 
 amount = float(input("Enter purchase amount: Rs. "))
 
@@ -10,10 +10,18 @@ elif amount <= 5000:
 else:
     discount = amount * 0.15
 
-# Calculate final amount
+# Apply discount
 discounted_amount = amount - discount
 
-print("\n----- BILL DETAILS -----")
+# Calculate 5% GST after discount
+gst = discounted_amount * 0.05
+
+# Calculate final bill
+final_amount = discounted_amount + gst
+
+print("\n----- FINAL BILL -----")
 print("Purchase Amount: Rs.", amount)
 print("Discount: Rs.", discount)
-print("Final Amount: Rs.", discounted_amount)
+print("Amount after Discount: Rs.", discounted_amount)
+print("GST (5%): Rs.", gst)
+print("Final Bill Amount: Rs.", final_amount)
